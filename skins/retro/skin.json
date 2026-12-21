@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "name": "Retro",
+  "title": "CALL DUCK",
+  "font": {
+    "family": [
+      "Lucida Console",
+      "Consolas"
+    ],
+    "file": null,
+    "title_bold": true
+  },
+  "pixel_zoom": "auto",
+  "palette": {
+    "panel": "#B4C196",
+    "fg": "#1C2414",
+    "dim": "#56603F",
+    "title": "#2E3A22",
+    "ok": "#1F4A1A",
+    "warn": "#8A3A0C",
+    "err": "#A0141A",
+    "info": "#183C70",
+    "track": "#9DAA80",
+    "shadow": "#000000"
+  },
+  "transparent_palette": {
+    "fg": "#E9F0D4",
+    "dim": "#A9B394",
+    "title": "#C9D6A8",
+    "ok": "#9BE07A",
+    "warn": "#FFB347",
+    "err": "#FF6B6B",
+    "info": "#8EC5FF",
+    "track": "#3A3A3A"
+  },
+  "frame": {
+    "image": "frame.png",
+    "slice": [
+      14,
+      14,
+      14,
+      14
+    ],
+    "inset": [
+      12,
+      12,
+      12,
+      12
+    ]
+  },
+  "badge": {
+    "anchor": "se",
+    "offset": [
+      -22,
+      -7
+    ],
+    "layer": "above",
+    "fps": 2,
+    "states": {
+      "idle": [
+        "led_green.png"
+      ],
+      "call": [
+        "led_amber.png"
+      ],
+      "restore": [
+        "led_amber.png",
+        "led_dark.png"
+      ],
+      "off": [
+        "led_dark.png"
+      ]
+    }
+  },
+  "glyphs": {
+    "dot": "square",
+    "playing": "▶",
+    "paused": "‖",
+    "stopped": "■",
+    "note": "♪",
+    "restore": "←"
+  },
+  "visualizer": {
+    "style": "blocks",
+    "bar": 0.67,
+    "gap": 0.33,
+    "height": 1.6,
+    "segments": 5,
+    "reflection": 0,
+    "centerline": null,
+    "colors": {
+      "idle": "fg",
+      "call": "warn",
+      "off": "dim"
+    }
+  },
+  "meter": {
+    "style": "segments",
+    "height": 0.5,
+    "segment": 3,
+    "gap": 1
+  },
+  "labels": {
+    "idle": "READY",
+    "arming": "RING",
+    "ducking": "FADING",
+    "ducked": "DUCK -{pct}",
+    "muted": "MUTE",
+    "muted_paused": "MUTE + PAUSE",
+    "paused_for_call": "PAUSE (CALL)",
+    "on_call": "ON CALL",
+    "releasing": "RESUME IN {secs}s",
+    "restoring": "FADE UP",
+    "stopping": "POWER DOWN…",
+    "error": "AUDIO ERR",
+    "no_signal": "NO SIGNAL {secs}s",
+    "waiting": "STANDBY",
+    "stopped": "POWER OFF",
+    "starting": "POWER ON…",
+    "restarting": "RESET…",
+    "not_running": "not running",
+    "nothing_playing": "no disc"
+  }
+}

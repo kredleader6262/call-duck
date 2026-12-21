@@ -1,0 +1,43 @@
+# This directory is also the live installation. Publish only release files.
+# This excludes all local JSON, credentials, logs, dumps, reports, task XML,
+# diagnostic output, temporary copies, virtual environments and editor files.
+/*
+!/.gitignore
+!/README.md
+!/SETUP.md
+!/VISUALIZER.md
+!/requirements.txt
+!/call_duck.py
+!/call_duck_overlay.py
+!/call_duck_share.py
+!/call_duck_skins.py
+!/call_duck_spotify.py
+!/call_duck_viz.py
+!/test_call_duck.py
+!/diagnose_audio_slowness.ps1
+!/find_audio_slowdown.ps1
+!/migrate_to_call_duck.ps1
+!/setup_share.ps1
+
+# Keep locally installed skins private unless explicitly included here.
+!/skins/
+/skins/*
+!/skins/SKINS.md
+!/skins/cyberpunk/
+!/skins/duck/
+!/skins/retro/
+/skins/*/*
+!/skins/*/skin.json
+!/skins/*/frame.png
+!/skins/cyberpunk/tag_call_1.png
+!/skins/cyberpunk/tag_call_2.png
+!/skins/cyberpunk/tag_idle.png
+!/skins/cyberpunk/tag_off.png
+!/skins/duck/duck_dive_1.png
+!/skins/duck/duck_dive_2.png
+!/skins/duck/duck_idle_1.png
+!/skins/duck/duck_idle_2.png
+!/skins/duck/duck_sleep.png
+!/skins/retro/led_amber.png
+!/skins/retro/led_dark.png
+!/skins/retro/led_green.png

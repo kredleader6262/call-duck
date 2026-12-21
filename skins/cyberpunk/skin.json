@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "name": "Cyberpunk",
+  "title": "CALL//DUCK",
+  "font": {
+    "family": [
+      "OCR A Extended",
+      "Cascadia Mono",
+      "Consolas"
+    ],
+    "file": null,
+    "title_bold": true
+  },
+  "pixel_zoom": "auto",
+  "palette": {
+    "panel": "#0B0A14",
+    "fg": "#DDF6FF",
+    "dim": "#6E7194",
+    "title": "#FF2A6D",
+    "ok": "#05D9E8",
+    "warn": "#FCEE0A",
+    "err": "#FF4D4D",
+    "info": "#B967FF",
+    "track": "#1E1C33",
+    "shadow": "#000000"
+  },
+  "transparent_palette": {
+    "dim": "#9EA2C8",
+    "track": "#2A2840"
+  },
+  "frame": {
+    "image": "frame.png",
+    "slice": [
+      20,
+      20,
+      20,
+      20
+    ],
+    "inset": [
+      6,
+      6,
+      6,
+      6
+    ]
+  },
+  "badge": {
+    "anchor": "ne",
+    "offset": [
+      -34,
+      -3
+    ],
+    "layer": "above",
+    "fps": 4,
+    "states": {
+      "idle": [
+        "tag_idle.png"
+      ],
+      "call": [
+        "tag_call_1.png",
+        "tag_call_2.png"
+      ],
+      "restore": [
+        "tag_idle.png",
+        "tag_off.png"
+      ],
+      "off": [
+        "tag_off.png"
+      ]
+    }
+  },
+  "glyphs": {
+    "dot": "diamond",
+    "playing": "►",
+    "paused": "‖",
+    "stopped": "■",
+    "note": "~",
+    "restore": "<"
+  },
+  "visualizer": {
+    "style": "bars",
+    "bar": 0.34,
+    "gap": 0.17,
+    "height": 1.6,
+    "segments": 6,
+    "reflection": 0,
+    "centerline": null,
+    "colors": {
+      "idle": [
+        "#05D9E8",
+        "#B967FF",
+        "#FF2A6D"
+      ],
+      "call": [
+        "#FCEE0A",
+        "#FF2A6D"
+      ],
+      "off": "dim"
+    }
+  },
+  "meter": {
+    "style": "segments",
+    "height": 0.35,
+    "segment": 2,
+    "gap": 1
+  },
+  "labels": {
+    "idle": "STANDBY",
+    "arming": "INCOMING…",
+    "ducking": "DAMPING",
+    "ducked": "DAMPED -{pct}",
+    "muted": "SILENCED",
+    "muted_paused": "SILENCED + HELD",
+    "paused_for_call": "HELD FOR CALL",
+    "on_call": "LINK ACTIVE",
+    "releasing": "RESTORE T-{secs}",
+    "restoring": "RESTORING",
+    "stopping": "SHUTDOWN…",
+    "error": "AUDIO FAULT",
+    "no_signal": "SIGNAL LOST {secs}s",
+    "waiting": "AWAITING DAEMON",
+    "stopped": "DAEMON OFFLINE",
+    "starting": "BOOTING…",
+    "restarting": "REBOOTING…",
+    "not_running": "offline",
+    "nothing_playing": "no stream"
+  }
+}

@@ -1,0 +1,7 @@
+pycaw>=20240316
+psutil>=5.9
+winrt-runtime>=3.2
+winrt-Windows.Foundation>=3.2
+winrt-Windows.Foundation.Collections>=3.2
+winrt-Windows.Media.Control>=3.2
+numpy>=2.0                  # /viz spectrum stream only (call_duck_viz.py)
